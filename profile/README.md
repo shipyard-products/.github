@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../assets/shipyard-logo.jpg" alt="Shipyard Logo" width="140" />
+  <img src="../assets/shipyard-products-logo.svg" alt="Shipyard Products Logo" width="140" />
 </p>
 
 <h1 align="center">Shipyard Products</h1>
