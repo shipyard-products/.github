@@ -1,4 +1,23 @@
-# shipyard-products
+<p align="center">
+  <img src="../assets/shipyard-logo.jpg" alt="Shipyard Logo" width="140" />
+</p>
+
+<h1 align="center">Shipyard Products</h1>
+<p align="center"><strong>End-user Products, Connectivity Clients & AI Workspace Runtimes | 面向终端用户的产品矩阵与客户端</strong></p>
+
+<p align="center">
+  <a href="https://xconnect.svc.plus"><img src="https://img.shields.io/badge/XConnect-Product%20Site-0B5C7A?style=for-the-badge" alt="XConnect" /></a>
+  <a href="https://console.svc.plus"><img src="https://img.shields.io/badge/Console-SVC%2B-181717?style=for-the-badge" alt="Console" /></a>
+  <a href="https://github.com/shipyard-products?tab=repositories"><img src="https://img.shields.io/badge/Repositories-69-2F855A?style=for-the-badge" alt="Repositories" /></a>
+  <a href="https://github.com/shipyard-kit"><img src="https://img.shields.io/badge/Core%20Platform-shipyard--kit-1E293B?style=for-the-badge" alt="Shipyard Kit" /></a>
+  <a href="https://github.com/cloud-neutral-infra"><img src="https://img.shields.io/badge/Infra-cloud--neutral--infra-475569?style=for-the-badge" alt="Infra" /></a>
+</p>
+
+<p align="center">
+  <img src="../assets/shipyard-hero.jpg" alt="Shipyard: Cloud-Neutral Open-Source SaaS Framework" width="100%" />
+</p>
+
+---
 
 End-user products, desktop shells, connectivity clients, agent runtimes, and ecosystem plugins for the **Shipyard / svc.plus** platform.
 
@@ -29,4 +48,4 @@ End-user products, desktop shells, connectivity clients, agent runtimes, and eco
 
 ## Related Organizations
 - [`shipyard-kit`](https://github.com/shipyard-kit) — Shared SaaS core platform (`accounts`, `billing-service`, `portal`, `content-service`, `distribution`, `knowledge`)
-- [`ai-workspace-infra`](https://github.com/ai-workspace-infra) — Infrastructure, GitOps, IaC, Playbooks, Observability, and `fluxgate`
+- [`cloud-neutral-infra`](https://github.com/cloud-neutral-infra) — Infrastructure, GitOps, IaC, Playbooks, Observability, and `fluxgate`
